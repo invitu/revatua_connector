@@ -4,7 +4,7 @@ from odoo import fields, models
 
 
 # A VOIR SI ON DEPLACE CES CLASSES DANS TRAJET_VOYAGE.PY
-class Passage(models.model):
+class Passage(models.Model):
     _name = 'passage'
     _description = "La liste de passages"
 
@@ -34,7 +34,7 @@ class Passage(models.model):
     nbre_camions = fields.Integer(string='Nombre Camions')
 
 
-class EtatDePassage(models.model):
+class EtatDePassage(models.Model):
     _name = 'etat.passage'
     _description = "Les états de passages dans le voyage concerné"
 

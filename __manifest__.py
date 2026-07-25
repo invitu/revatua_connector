@@ -11,13 +11,13 @@ Ce module permet de se conneter à l'API de Revatua
     'website': 'http://www.invitu.com',
 
     'category': 'API',
-    'version': '1.0',
+    'version': '18.0.1.0.0',
 
     # any module necessary for this one to work correctly
     'depends': [
         'base',
         'product',
-        'l10n_pf_archipels',
+        'l10n_pf_islands',
     ],
 
     # always loaded
